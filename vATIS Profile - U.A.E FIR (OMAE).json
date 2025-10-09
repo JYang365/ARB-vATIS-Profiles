@@ -1,5 +1,5 @@
 {
-  "name": "U.A.E (OMAE) 30 AUG 2025",
+  "name": "U.A.E (OMAE) 24 AUG 2025",
   "id": "f297df70-3efa-4eeb-8633-2a6b47fdfd2a",
   "updateUrl": "https://raw.githubusercontent.com/JYang365/vATIS-Profiles/refs/heads/main/vATIS%20Profile%20-%20U.A.E%20FIR%20(OMAE).json",
   "updateSerial": 2025082401,
@@ -8,7 +8,7 @@
       "id": "391a0ce0-0599-4240-a2dc-83bd493bd4fe",
       "ordinal": 0,
       "identifier": "OMDB",
-      "name": "Dubai UPDATE FOR MARLON",
+      "name": "Dubai",
       "atisType": "Departure",
       "codeRange": {
         "low": "A",
@@ -12925,8 +12925,8 @@
     {
       "id": "6ea2e70f-0e94-4aca-ba90-0efc71159080",
       "ordinal": 0,
-      "identifier": "FAOR",
-      "name": "testing",
+      "identifier": "OMSJ",
+      "name": "Sharjah",
       "atisType": "Combined",
       "codeRange": {
         "low": "A",
